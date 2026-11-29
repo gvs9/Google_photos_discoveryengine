@@ -1,17 +1,17 @@
 # Google Photos Discovery Engine: Insight Report
 
 ## 1. Executive Summary
-- **Top Issue**: The most critical gap is the **Expression Gap**, driven by 220 user complaints.
-- **Key Finding**: Users frequently struggle with: 'Inconsistent and incorrect person grouping in Google Photos' facial recognition.'
-- **Actionable Proxy**: The recommended metric proxy to track improvement is: `% searches with zero clicks`.
+- **Top Issue**: The most critical gap is the **Intent Gap**, driven by 183 user complaints.
+- **Key Finding**: Users frequently struggle with: 'Inaccurate facial recognition grouping in Google Photos'
+- **Actionable Proxy**: The recommended metric proxy to track improvement is: `% searches followed by immediate query refinement`.
 
 ## 2. Data Collection Summary
-- **Total Analyzed Chunks**: 1177
+- **Total Analyzed Chunks**: 1199
 - **Relevance Pass Rate**: Validated retrieval-related chunks successfully grouped into opportunity clusters.
 
 ## 3. Key Retrieval Problems (Top Clusters)
-### Rank 1: Inconsistent and incorrect person grouping in Google Photos' facial recognition. (Volume: 67)
-- **Primary Gap**: Expression Gap
+### Rank 1: Inaccurate facial recognition grouping in Google Photos (Volume: 68)
+- **Primary Gap**: Intent Gap
 - **Top Memory Cues**: ["visual details"], ["date"], ["location"]
 - **Top Behaviors**: ["browse"], ["searched keywords"], ["scrolled timeline", "searched keywords"]
 - **Verbatim Evidence**: *"Facial recognition grouped the wrong people together. Context: I rarely"*
@@ -22,43 +22,43 @@
 - **Top Behaviors**: ["searched keywords"], ["browse"], ["scrolled timeline", "searched keywords"]
 - **Verbatim Evidence**: *"Timeline scroll is too slow and crashes often. Context: Not foolproof"*
 
-### Rank 3: Irrelevant search results in Google Photos (Volume: 55)
+### Rank 3: Related image retrieval issue in Google Photos (Volume: 57)
 - **Primary Gap**: Intent Gap
-- **Top Memory Cues**: ["visual details"], ["date"], ["person"]
+- **Top Memory Cues**: ["visual details"], ["date"], ["location"]
 - **Top Behaviors**: ["browse"], ["searched keywords"], ["scrolled timeline"]
 - **Verbatim Evidence**: *"Search results show completely unrelated images. Context: So I"*
 
-### Rank 4: Recent UI update: missing search bar (Volume: 52)
+### Rank 4: Removed search bar in Google Photos UI update (Volume: 52)
 - **Primary Gap**: Expression Gap
 - **Top Memory Cues**: ["visual details"], ["date"], ["person"]
 - **Top Behaviors**: ["searched keywords"], ["browse"], ["scrolled timeline"]
 - **Verbatim Evidence**: *"Recent UI update removed the search bar. Context: However Google"*
 
-### Rank 5: Photos unexpectedly deleted or missing, varying user perspectives (Volume: 45)
+### Rank 5: Unwanted deletion of photos without notice (Volume: 46)
 - **Primary Gap**: Recovery Gap
 - **Top Memory Cues**: ["visual details"], ["date"], ["person"]
 - **Top Behaviors**: ["browse"], ["searched keywords"], ["scrolled timeline", "searched keywords"]
 - **Verbatim Evidence**: *"Photos are missing or completely deleted without warning. Context: Deleted all"*
 
-### Rank 6: Albums sync issues with cloud backup in Google Photos (Volume: 44)
+### Rank 6: Inaccurate search by location and face in Google Photos (Volume: 45)
 - **Primary Gap**: Intent Gap
-- **Top Memory Cues**: ["visual details"], ["date"], ["person"]
-- **Top Behaviors**: ["searched keywords"], ["browse"], ["scrolled timeline", "searched keywords"]
-- **Verbatim Evidence**: *"Albums are not syncing with the cloud backup. Context: A photo"*
-
-### Rank 7: Issue with search by location and face functionality in Google Photos (Volume: 43)
-- **Primary Gap**: Expression Gap
 - **Top Memory Cues**: ["visual details"], ["date"], ["location"]
 - **Top Behaviors**: ["searched keywords"], ["browse"], ["scrolled timeline", "searched keywords"]
 - **Verbatim Evidence**: *"Search by location or face is not working correctly. Context: I am"*
 
-### Rank 8: Battery consumption during photos indexing (Volume: 37)
+### Rank 7: Battery consumption during photos indexing (Volume: 38)
 - **Primary Gap**: Presentation Gap
 - **Top Memory Cues**: ["visual details"], ["date"], ["person"]
 - **Top Behaviors**: ["searched keywords"], ["browse"], ["scrolled timeline", "searched keywords"]
 - **Verbatim Evidence**: *"App uses too much battery when indexing photos. Context: Tremendous help"*
 
-### Rank 9: Cannot locate backed-up old photos in Google Photos (Volume: 32)
+### Rank 8: Syncing issues with cloud backup: non-synced albums (Volume: 35)
+- **Primary Gap**: Presentation Gap
+- **Top Memory Cues**: ["visual details"], ["date"], ["location"]
+- **Top Behaviors**: ["searched keywords"], ["browse"], ["scrolled timeline", "searched keywords"]
+- **Verbatim Evidence**: *"Albums are not syncing with the cloud backup. Context: It seems"*
+
+### Rank 9: Cannot find old backed-up photos (Volume: 32)
 - **Primary Gap**: Presentation Gap
 - **Top Memory Cues**: ["visual details"], ["date"], ["person"]
 - **Top Behaviors**: ["browse"], ["searched keywords"], ["scrolled timeline", "searched keywords"]
@@ -73,32 +73,32 @@
 ## 4. Memory Cue Analysis
 | Cue Type | Frequency |
 |---|---|
-| [] | 642 |
-| ["visual details"] | 297 |
-| ["date"] | 124 |
+| [] | 655 |
+| ["visual details"] | 303 |
+| ["date"] | 125 |
 | ["person"] | 42 |
-| ["location"] | 38 |
+| ["location"] | 40 |
 
 
 ## 5. Gap Distribution
 | Gap | Volume |
 |---|---|
-| Expression Gap | 220 |
-| Presentation Gap | 129 |
-| Intent Gap | 99 |
-| Recovery Gap | 56 |
+| Intent Gap | 183 |
+| Presentation Gap | 165 |
+| Expression Gap | 102 |
+| Recovery Gap | 57 |
 
 
 ## 6. Opportunity Scorecard
 | Rank | Gap | Composite Score | Recommended Metric Proxy |
 |---|---|---|---|
-| 1 | **Expression Gap** | 1.52 | % searches with zero clicks |
-| 2 | **Presentation Gap** | 0.6 | % sessions with rapid scrolling and exit |
-| 3 | **Intent Gap** | 0.42 | % searches followed by immediate query refinement |
-| 4 | **Recovery Gap** | 0.25 | % blank search abandonment |
+| 1 | **Intent Gap** | 0.95 | % searches followed by immediate query refinement |
+| 2 | **Presentation Gap** | 0.76 | % sessions with rapid scrolling and exit |
+| 3 | **Expression Gap** | 0.56 | % searches with zero clicks |
+| 4 | **Recovery Gap** | 0.27 | % blank search abandonment |
 
 
 ## 7. Recommended Next Step
-Focus immediate product investigation on the **Expression Gap**.
+Focus immediate product investigation on the **Intent Gap**.
 The most prevalent issue reported by users in this area is:
 > *"Facial recognition grouped the wrong people together. Context: I rarely"*

@@ -2,9 +2,9 @@
   "clusters": [
     {
       "rank": 1,
-      "label": "Inaccurate facial recognition grouping in Google Photos",
-      "volume": 68,
-      "gap": "Intent Gap",
+      "label": "Inconsistent and incorrect person grouping in Google Photos' facial recognition.",
+      "volume": 69,
+      "gap": "Recovery Gap",
       "top_quotes": [
         "Facial recognition grouped the wrong people together. Context: I rarely",
         "Facial recognition grouped the wrong people together. Context: I am",
@@ -49,7 +49,7 @@
     {
       "rank": 3,
       "label": "Related image retrieval issue in Google Photos",
-      "volume": 57,
+      "volume": 58,
       "gap": "Intent Gap",
       "top_quotes": [
         "Search results show completely unrelated images. Context: So I",
@@ -71,8 +71,8 @@
     },
     {
       "rank": 4,
-      "label": "Removed search bar in Google Photos UI update",
-      "volume": 52,
+      "label": "Recent UI update: missing search bar",
+      "volume": 53,
       "gap": "Expression Gap",
       "top_quotes": [
         "Recent UI update removed the search bar. Context: However Google",
@@ -94,31 +94,8 @@
     },
     {
       "rank": 5,
-      "label": "Unwanted deletion of photos without notice",
-      "volume": 46,
-      "gap": "Recovery Gap",
-      "top_quotes": [
-        "Photos are missing or completely deleted without warning. Context: Deleted all",
-        "Photos are missing or completely deleted without warning. Context: New search",
-        "Photos are missing or completely deleted without warning. Context: No way",
-        "Photos are missing or completely deleted without warning. Context: Why remove",
-        "Photos are missing or completely deleted without warning. Context: I cannot"
-      ],
-      "memory_cues": [
-        "[\"visual details\"]",
-        "[\"date\"]",
-        "[\"person\"]"
-      ],
-      "behavior_tags": [
-        "[\"browse\"]",
-        "[\"searched keywords\"]",
-        "[\"scrolled timeline\", \"searched keywords\"]"
-      ]
-    },
-    {
-      "rank": 6,
       "label": "Inaccurate search by location and face in Google Photos",
-      "volume": 45,
+      "volume": 46,
       "gap": "Intent Gap",
       "top_quotes": [
         "Search by location or face is not working correctly. Context: I am",
@@ -139,9 +116,32 @@
       ]
     },
     {
+      "rank": 6,
+      "label": "Unwanted deletion of photos without notice",
+      "volume": 46,
+      "gap": "Expression Gap",
+      "top_quotes": [
+        "Photos are missing or completely deleted without warning. Context: Deleted all",
+        "Photos are missing or completely deleted without warning. Context: New search",
+        "Photos are missing or completely deleted without warning. Context: No way",
+        "Photos are missing or completely deleted without warning. Context: Why remove",
+        "Photos are missing or completely deleted without warning. Context: I cannot"
+      ],
+      "memory_cues": [
+        "[\"visual details\"]",
+        "[\"date\"]",
+        "[\"person\"]"
+      ],
+      "behavior_tags": [
+        "[\"browse\"]",
+        "[\"searched keywords\"]",
+        "[\"scrolled timeline\", \"searched keywords\"]"
+      ]
+    },
+    {
       "rank": 7,
       "label": "Battery consumption during photos indexing",
-      "volume": 38,
+      "volume": 41,
       "gap": "Presentation Gap",
       "top_quotes": [
         "App uses too much battery when indexing photos. Context: Tremendous help",
@@ -163,9 +163,9 @@
     },
     {
       "rank": 8,
-      "label": "Syncing issues with cloud backup: non-synced albums",
-      "volume": 35,
-      "gap": "Presentation Gap",
+      "label": "Albums sync issues with cloud backup",
+      "volume": 37,
+      "gap": "Recovery Gap",
       "top_quotes": [
         "Albums are not syncing with the cloud backup. Context: It seems",
         "Albums are not syncing with the cloud backup. Context: Amazing Features",
@@ -186,9 +186,9 @@
     },
     {
       "rank": 9,
-      "label": "Cannot find old backed-up photos",
+      "label": "Inconsistent search results for backed-up old photos in Google Photos",
       "volume": 32,
-      "gap": "Presentation Gap",
+      "gap": "Intent Gap",
       "top_quotes": [
         "Cannot find old photos even though they are backed up. Context: Not Perfect",
         "Cannot find old photos even though they are backed up. Context: Unfortunately I",
@@ -209,24 +209,24 @@
     },
     {
       "rank": 10,
-      "label": "Lack of date-based search in Google Photos",
-      "volume": 29,
+      "label": "Limited search by dates or years in Google Photos",
+      "volume": 25,
       "gap": "Expression Gap",
       "top_quotes": [
-        "Can't search by specific dates or years anymore. Context: This app",
         "Can't search by specific dates or years anymore. Context: Fix Google",
-        "Can't search by specific dates or years anymore. Context: This app",
-        "Can't search by specific dates or years anymore. Context: app never",
-        "Can't search by specific dates or years anymore. Context: When the"
+        "Can't search by specific dates or years anymore. Context: When the",
+        "Can't search by specific dates or years anymore. Context: WTH... Why",
+        "Can't search by specific dates or years anymore. Context: Most of",
+        "Can't search by specific dates or years anymore. Context: It happens"
       ],
       "memory_cues": [
         "[\"visual details\"]",
         "[\"date\"]",
-        "[\"person\"]"
+        "[\"date\", \"person\"]"
       ],
       "behavior_tags": [
-        "[\"searched keywords\"]",
         "[\"browse\"]",
+        "[\"searched keywords\"]",
         "[\"scrolled timeline\", \"searched keywords\"]"
       ]
     },
@@ -277,9 +277,9 @@
     },
     {
       "rank": 13,
-      "label": "Inconsistent and inaccurate location and face search in Google Photos",
-      "volume": 8,
-      "gap": "Intent Gap",
+      "label": "Correcting search by location and face in Google Photos",
+      "volume": 9,
+      "gap": "Expression Gap",
       "top_quotes": [
         "Search by location or face is not working correctly. Context: Google Photos",
         "Search by location or face is not working correctly. Context: Photos used",
@@ -299,7 +299,7 @@
     },
     {
       "rank": 14,
-      "label": "Removed search bar in Google Photos' recent UI update",
+      "label": "Recent UI update: missing search bar in Google Photos",
       "volume": 8,
       "gap": "Expression Gap",
       "top_quotes": [
@@ -322,9 +322,9 @@
     },
     {
       "rank": 15,
-      "label": "Syncing issues with cloud backup in Google Photos",
-      "volume": 5,
-      "gap": "Intent Gap",
+      "label": "Album syncing issues in Google Photos",
+      "volume": 6,
+      "gap": "Recovery Gap",
       "top_quotes": [
         "Albums are not syncing with the cloud backup. Context: A photo",
         "Albums are not syncing with the cloud backup. Context: Google Photos",
@@ -333,7 +333,30 @@
         "Albums are not syncing with the cloud backup. Context: my photos"
       ],
       "memory_cues": [
-        "[\"visual details\"]"
+        "[\"visual details\"]",
+        "[\"location\"]"
+      ],
+      "behavior_tags": [
+        "[\"browse\"]",
+        "[\"searched keywords\"]"
+      ]
+    },
+    {
+      "rank": 16,
+      "label": "Lack of date-based search in Google Photos",
+      "volume": 5,
+      "gap": "Expression Gap",
+      "top_quotes": [
+        "Can't search by specific dates or years anymore. Context: This app",
+        "Can't search by specific dates or years anymore. Context: This app",
+        "Can't search by specific dates or years anymore. Context: app never",
+        "Can't search by specific dates or years anymore. Context: this app",
+        "Can't search by specific dates or years anymore. Context: This app"
+      ],
+      "memory_cues": [
+        "[\"visual details\"]",
+        "[\"person\"]",
+        "[\"date\"]"
       ],
       "behavior_tags": [
         "[\"browse\"]",

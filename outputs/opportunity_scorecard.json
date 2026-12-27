@@ -1,43 +1,43 @@
 {
   "gaps": [
     {
-      "gap": "Recovery Gap",
-      "volume_score": 0.76,
-      "severity_score": 3.28,
-      "uniqueness_score": 4.19,
-      "feasibility_score": 3.71,
-      "composite_score": 1.08,
+      "gap": "Intent Gap",
+      "volume_score": 0.88,
+      "severity_score": 3.2,
+      "uniqueness_score": 2.89,
+      "feasibility_score": 3.69,
+      "composite_score": 1.22,
       "top_clusters": [
-        "Inconsistent and incorrect facial groupings in Google Photos",
-        "Album syncing issues with cloud backup in Google Photos",
-        "Inconsistent search results for backed-up old photos in Google Photos"
+        "Related image retrieval issue in Google Photos",
+        "Inconsistent and inaccurate search by location and face in Google Photos",
+        "Unwanted deletion of photos without notice"
       ],
       "top_evidence_quotes": [
-        "Facial recognition grouped the wrong people together. Context: I rarely",
-        "Facial recognition grouped the wrong people together. Context: I am",
-        "Facial recognition grouped the wrong people together. Context: Google Photos",
-        "Facial recognition grouped the wrong people together. Context: Older version",
-        "Facial recognition grouped the wrong people together. Context: When searching",
-        "Albums are not syncing with the cloud backup. Context: It seems",
-        "Albums are not syncing with the cloud backup. Context: Amazing Features",
-        "Albums are not syncing with the cloud backup. Context: One of",
-        "Albums are not syncing with the cloud backup. Context: Recent updates",
-        "Albums are not syncing with the cloud backup. Context: I'm a"
+        "Search results show completely unrelated images. Context: So I",
+        "Search results show completely unrelated images. Context: Just exchanging",
+        "Search results show completely unrelated images. Context: They give",
+        "Search results show completely unrelated images. Context: WRONG. Instead,",
+        "Search results show completely unrelated images. Context: Love love",
+        "Search by location or face is not working correctly. Context: I am",
+        "Search by location or face is not working correctly. Context: Searched online",
+        "Search by location or face is not working correctly. Context: The new",
+        "Search by location or face is not working correctly. Context: This was",
+        "Search by location or face is not working correctly. Context: this app"
       ],
-      "recommended_metric_proxy": "% blank search abandonment",
-      "total_volume": 151
+      "recommended_metric_proxy": "% searches followed by immediate query refinement",
+      "total_volume": 176
     },
     {
       "gap": "Expression Gap",
-      "volume_score": 1.11,
-      "severity_score": 3.19,
-      "uniqueness_score": 3.66,
-      "feasibility_score": 2.17,
-      "composite_score": 0.93,
+      "volume_score": 0.76,
+      "severity_score": 3.23,
+      "uniqueness_score": 4.01,
+      "feasibility_score": 3.1,
+      "composite_score": 0.85,
       "top_clusters": [
-        "Related image retrieval issue in Google Photos",
         "Recent UI update: missing search bar",
-        "Unwarranted deletion of photos"
+        "Albums sync issues with cloud backup",
+        "Lost ability to search by dates or years in Google Photos"
       ],
       "top_evidence_quotes": [
         "Recent UI update removed the search bar. Context: However Google",
@@ -45,26 +45,52 @@
         "Recent UI update removed the search bar. Context: Thousands of",
         "Recent UI update removed the search bar. Context: Right now,",
         "Recent UI update removed the search bar. Context: Great with",
-        "Search results show completely unrelated images. Context: So I",
-        "Search results show completely unrelated images. Context: Just exchanging",
-        "Search results show completely unrelated images. Context: They give",
-        "Search results show completely unrelated images. Context: WRONG. Instead,",
-        "Search results show completely unrelated images. Context: Love love"
+        "Albums are not syncing with the cloud backup. Context: It seems",
+        "Albums are not syncing with the cloud backup. Context: Amazing Features",
+        "Albums are not syncing with the cloud backup. Context: One of",
+        "Albums are not syncing with the cloud backup. Context: Recent updates",
+        "Albums are not syncing with the cloud backup. Context: I'm a"
       ],
       "recommended_metric_proxy": "% searches with zero clicks",
-      "total_volume": 222
+      "total_volume": 152
+    },
+    {
+      "gap": "Recovery Gap",
+      "volume_score": 0.39,
+      "severity_score": 3.26,
+      "uniqueness_score": 3.24,
+      "feasibility_score": 3.96,
+      "composite_score": 0.62,
+      "top_clusters": [
+        "Inconsistent and incorrect facial groupings in Google Photos",
+        "Cannot find old backed-up photos"
+      ],
+      "top_evidence_quotes": [
+        "Facial recognition grouped the wrong people together. Context: I rarely",
+        "Facial recognition grouped the wrong people together. Context: I am",
+        "Facial recognition grouped the wrong people together. Context: Older version",
+        "Facial recognition grouped the wrong people together. Context: When searching",
+        "Facial recognition grouped the wrong people together. Context: Also: The",
+        "Cannot find old photos even though they are backed up. Context: Not Perfect",
+        "Cannot find old photos even though they are backed up. Context: Unfortunately I",
+        "Cannot find old photos even though they are backed up. Context: Search used",
+        "Cannot find old photos even though they are backed up. Context: Your search",
+        "Cannot find old photos even though they are backed up. Context: Photos go"
+      ],
+      "recommended_metric_proxy": "% blank search abandonment",
+      "total_volume": 78
     },
     {
       "gap": "Presentation Gap",
-      "volume_score": 0.5,
-      "severity_score": 3.17,
-      "uniqueness_score": 4.23,
-      "feasibility_score": 2.68,
-      "composite_score": 0.47,
+      "volume_score": 0.54,
+      "severity_score": 3.21,
+      "uniqueness_score": 4.45,
+      "feasibility_score": 2.88,
+      "composite_score": 0.55,
       "top_clusters": [
-        "Excessive battery consumption during photos indexing",
+        "Battery consumption during photos indexing",
         "Slow and crashing timeline scroll in Google Photos",
-        "Slow and crashing timeline scroll in Google Photos"
+        "Issue with retrieving old photos in Google Photos"
       ],
       "top_evidence_quotes": [
         "App uses too much battery when indexing photos. Context: Tremendous help",
@@ -79,27 +105,7 @@
         "Timeline scroll is too slow and crashes often. Context: Thank goodness"
       ],
       "recommended_metric_proxy": "% sessions with rapid scrolling and exit",
-      "total_volume": 99
-    },
-    {
-      "gap": "Intent Gap",
-      "volume_score": 0.25,
-      "severity_score": 3.3,
-      "uniqueness_score": 3.42,
-      "feasibility_score": 2.85,
-      "composite_score": 0.26,
-      "top_clusters": [
-        "Inaccurate search by location and face in Google Photos"
-      ],
-      "top_evidence_quotes": [
-        "Search by location or face is not working correctly. Context: I am",
-        "Search by location or face is not working correctly. Context: Searched online",
-        "Search by location or face is not working correctly. Context: The new",
-        "Search by location or face is not working correctly. Context: This was",
-        "Search by location or face is not working correctly. Context: this app"
-      ],
-      "recommended_metric_proxy": "% searches followed by immediate query refinement",
-      "total_volume": 50
+      "total_volume": 107
     }
   ]
 }

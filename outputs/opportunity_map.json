@@ -2,32 +2,9 @@
   "clusters": [
     {
       "rank": 1,
-      "label": "Inconsistent and incorrect facial groupings in Google Photos",
-      "volume": 69,
-      "gap": "Recovery Gap",
-      "top_quotes": [
-        "Facial recognition grouped the wrong people together. Context: I rarely",
-        "Facial recognition grouped the wrong people together. Context: I am",
-        "Facial recognition grouped the wrong people together. Context: Google Photos",
-        "Facial recognition grouped the wrong people together. Context: Older version",
-        "Facial recognition grouped the wrong people together. Context: When searching"
-      ],
-      "memory_cues": [
-        "[\"visual details\"]",
-        "[\"date\"]",
-        "[\"location\"]"
-      ],
-      "behavior_tags": [
-        "[\"browse\"]",
-        "[\"searched keywords\"]",
-        "[\"scrolled timeline\", \"searched keywords\"]"
-      ]
-    },
-    {
-      "rank": 2,
       "label": "Related image retrieval issue in Google Photos",
-      "volume": 58,
-      "gap": "Expression Gap",
+      "volume": 59,
+      "gap": "Intent Gap",
       "top_quotes": [
         "Search results show completely unrelated images. Context: So I",
         "Search results show completely unrelated images. Context: Just exchanging",
@@ -47,7 +24,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "label": "Recent UI update: missing search bar",
       "volume": 54,
       "gap": "Expression Gap",
@@ -70,9 +47,9 @@
       ]
     },
     {
-      "rank": 4,
-      "label": "Inaccurate search by location and face in Google Photos",
-      "volume": 50,
+      "rank": 3,
+      "label": "Inconsistent and inaccurate search by location and face in Google Photos",
+      "volume": 52,
       "gap": "Intent Gap",
       "top_quotes": [
         "Search by location or face is not working correctly. Context: I am",
@@ -93,10 +70,33 @@
       ]
     },
     {
+      "rank": 4,
+      "label": "Battery consumption during photos indexing",
+      "volume": 48,
+      "gap": "Presentation Gap",
+      "top_quotes": [
+        "App uses too much battery when indexing photos. Context: Tremendous help",
+        "App uses too much battery when indexing photos. Context: I am",
+        "App uses too much battery when indexing photos. Context: Works well,",
+        "App uses too much battery when indexing photos. Context: Search doesn't",
+        "App uses too much battery when indexing photos. Context: The new"
+      ],
+      "memory_cues": [
+        "[\"visual details\"]",
+        "[\"date\"]",
+        "[\"person\"]"
+      ],
+      "behavior_tags": [
+        "[\"searched keywords\"]",
+        "[\"browse\"]",
+        "[\"scrolled timeline\", \"searched keywords\"]"
+      ]
+    },
+    {
       "rank": 5,
-      "label": "Unwarranted deletion of photos",
-      "volume": 46,
-      "gap": "Expression Gap",
+      "label": "Unwanted deletion of photos without notice",
+      "volume": 47,
+      "gap": "Intent Gap",
       "top_quotes": [
         "Photos are missing or completely deleted without warning. Context: Deleted all",
         "Photos are missing or completely deleted without warning. Context: New search",
@@ -110,27 +110,27 @@
         "[\"person\"]"
       ],
       "behavior_tags": [
-        "[\"browse\"]",
         "[\"searched keywords\"]",
+        "[\"browse\"]",
         "[\"scrolled timeline\", \"searched keywords\"]"
       ]
     },
     {
       "rank": 6,
-      "label": "Excessive battery consumption during photos indexing",
-      "volume": 45,
-      "gap": "Presentation Gap",
+      "label": "Inconsistent and incorrect facial groupings in Google Photos",
+      "volume": 44,
+      "gap": "Recovery Gap",
       "top_quotes": [
-        "App uses too much battery when indexing photos. Context: Tremendous help",
-        "App uses too much battery when indexing photos. Context: I am",
-        "App uses too much battery when indexing photos. Context: Works well,",
-        "App uses too much battery when indexing photos. Context: Search doesn't",
-        "App uses too much battery when indexing photos. Context: The new"
+        "Facial recognition grouped the wrong people together. Context: I rarely",
+        "Facial recognition grouped the wrong people together. Context: I am",
+        "Facial recognition grouped the wrong people together. Context: Older version",
+        "Facial recognition grouped the wrong people together. Context: When searching",
+        "Facial recognition grouped the wrong people together. Context: Also: The"
       ],
       "memory_cues": [
         "[\"visual details\"]",
         "[\"date\"]",
-        "[\"person\"]"
+        "[\"date\", \"person\"]"
       ],
       "behavior_tags": [
         "[\"searched keywords\"]",
@@ -163,9 +163,9 @@
     },
     {
       "rank": 8,
-      "label": "Album syncing issues with cloud backup in Google Photos",
-      "volume": 37,
-      "gap": "Recovery Gap",
+      "label": "Albums sync issues with cloud backup",
+      "volume": 38,
+      "gap": "Expression Gap",
       "top_quotes": [
         "Albums are not syncing with the cloud backup. Context: It seems",
         "Albums are not syncing with the cloud backup. Context: Amazing Features",
@@ -186,7 +186,7 @@
     },
     {
       "rank": 9,
-      "label": "Inconsistent search results for backed-up old photos in Google Photos",
+      "label": "Cannot find old backed-up photos",
       "volume": 34,
       "gap": "Recovery Gap",
       "top_quotes": [
@@ -209,7 +209,7 @@
     },
     {
       "rank": 10,
-      "label": "Lack of date-based search in Google Photos",
+      "label": "Lost ability to search by dates or years in Google Photos",
       "volume": 26,
       "gap": "Expression Gap",
       "top_quotes": [
@@ -232,7 +232,7 @@
     },
     {
       "rank": 11,
-      "label": "Limited date-based search in Google Photos",
+      "label": "Lack of date-based search in Google Photos",
       "volume": 13,
       "gap": "Expression Gap",
       "top_quotes": [
@@ -255,31 +255,9 @@
     },
     {
       "rank": 12,
-      "label": "Issue with location and face search in Google Photos",
+      "label": "Issue with retrieving old photos in Google Photos",
       "volume": 11,
-      "gap": "Expression Gap",
-      "top_quotes": [
-        "Search by location or face is not working correctly. Context: Google Photos",
-        "Search by location or face is not working correctly. Context: Photos used",
-        "Search by location or face is not working correctly. Context: MY PHOTOS",
-        "Search by location or face is not working correctly. Context: Google Photos",
-        "Search by location or face is not working correctly. Context: Photos search"
-      ],
-      "memory_cues": [
-        "[\"visual details\"]",
-        "[\"date\", \"location\"]",
-        "[\"location\"]"
-      ],
-      "behavior_tags": [
-        "[\"browse\"]",
-        "[\"searched keywords\"]"
-      ]
-    },
-    {
-      "rank": 13,
-      "label": "Inability to locate old backed-up photos in Google Photos",
-      "volume": 11,
-      "gap": "Recovery Gap",
+      "gap": "Presentation Gap",
       "top_quotes": [
         "Cannot find old photos even though they are backed up. Context: Google Photos",
         "Cannot find old photos even though they are backed up. Context: Google Photos",
@@ -298,9 +276,31 @@
       ]
     },
     {
+      "rank": 13,
+      "label": "Inconsistent and inaccurate location and face search in Google Photos",
+      "volume": 11,
+      "gap": "Intent Gap",
+      "top_quotes": [
+        "Search by location or face is not working correctly. Context: Google Photos",
+        "Search by location or face is not working correctly. Context: Photos used",
+        "Search by location or face is not working correctly. Context: MY PHOTOS",
+        "Search by location or face is not working correctly. Context: Google Photos",
+        "Search by location or face is not working correctly. Context: Photos search"
+      ],
+      "memory_cues": [
+        "[\"visual details\"]",
+        "[\"date\", \"location\"]",
+        "[\"location\"]"
+      ],
+      "behavior_tags": [
+        "[\"browse\"]",
+        "[\"searched keywords\"]"
+      ]
+    },
+    {
       "rank": 14,
       "label": "Removed search bar in Google Photos' recent UI update",
-      "volume": 9,
+      "volume": 10,
       "gap": "Expression Gap",
       "top_quotes": [
         "Recent UI update removed the search bar. Context: Google photos",
@@ -344,9 +344,31 @@
     },
     {
       "rank": 16,
-      "label": "Syncing issues with cloud backup in Google Photos",
+      "label": "Inaccurate facial recognition grouping in Google Photos",
+      "volume": 7,
+      "gap": "Intent Gap",
+      "top_quotes": [
+        "Facial recognition grouped the wrong people together. Context: Google Photos",
+        "Facial recognition grouped the wrong people together. Context: the google",
+        "Facial recognition grouped the wrong people together. Context: Google photos",
+        "Facial recognition grouped the wrong people together. Context: Google photos",
+        "Facial recognition grouped the wrong people together. Context: Google Photos"
+      ],
+      "memory_cues": [
+        "[\"visual details\"]",
+        "[\"location\"]",
+        "[\"date\"]"
+      ],
+      "behavior_tags": [
+        "[\"searched keywords\"]",
+        "[\"browse\"]"
+      ]
+    },
+    {
+      "rank": 17,
+      "label": "Cloud sync issues in Google Photos: Album syncing problem",
       "volume": 6,
-      "gap": "Presentation Gap",
+      "gap": "Expression Gap",
       "top_quotes": [
         "Albums are not syncing with the cloud backup. Context: A photo",
         "Albums are not syncing with the cloud backup. Context: Google Photos",
@@ -364,7 +386,7 @@
       ]
     },
     {
-      "rank": 17,
+      "rank": 18,
       "label": "Limited or unavailable date-based search in Google Photos",
       "volume": 5,
       "gap": "Expression Gap",
